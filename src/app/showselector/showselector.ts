@@ -1,8 +1,9 @@
 import { Component } from '@angular/core';
+import { Selector } from '../selector/selector';
 
 @Component({
   selector: 'app-showselector',
-  imports: [],
+  imports: [Selector],
   templateUrl: './showselector.html',
   styleUrl: './showselector.css',
 })
